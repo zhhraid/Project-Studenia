@@ -46,23 +46,24 @@
 
     <div class="relative z-10 w-full max-w-md rounded-[32px] bg-white/95 p-8 shadow-fancy backdrop-blur-xl sm:p-10">
         <div class="flex flex-col items-center text-center">
-            <img src="/images/logo-placeholder.png" alt="Studenia logo" class="h-20 w-20 rounded-full border border-slate-200 bg-slate-100 p-3 shadow-sm" />
+            <img src="/images/logo.png" alt="Studenia logo" class="h-20 w-auto p-2" />
             <h1 class="mt-6 text-2xl font-semibold text-slate-900">Selamat Datang!</h1>
             <p class="mt-2 text-sm text-slate-500">Silahkan login untuk melanjutkan</p>
         </div>
 
         <div class="mt-10 rounded-[28px] border border-slate-200 bg-surface p-5 shadow-sm">
             <div class="grid gap-3 rounded-[20px] bg-white p-2 shadow-sm sm:grid-cols-2">
-                <button class="rounded-[18px] bg-[#5B5DCF] px-4 py-3 text-sm font-semibold text-white shadow-inner transition">Email</button>
-                <button class="rounded-[18px] bg-transparent px-4 py-3 text-sm font-semibold text-slate-500 transition hover:bg-slate-100">WhatsApp</button>
+                <button id="login-email-btn" type="button" class="rounded-[18px] bg-[#5B5DCF] px-4 py-3 text-sm font-semibold text-white shadow-inner transition">Email</button>
+                <button id="login-wa-btn" type="button" class="rounded-[18px] bg-transparent px-4 py-3 text-sm font-semibold text-slate-500 transition hover:bg-slate-100">WhatsApp</button>
             </div>
 
             <form action="/dashboard" method="post" class="mt-8 space-y-5">
+                <input type="hidden" name="login_method" id="login-method" value="email" />
                 <div>
-                    <label class="mb-2 block text-sm font-semibold text-slate-700">Email</label>
+                    <label id="login-credential-label" class="mb-2 block text-sm font-semibold text-slate-700">Email</label>
                     <div class="flex items-center gap-3 rounded-3xl border border-slate-200 bg-white px-3 py-3 shadow-sm focus-within:border-[#5B5DCF]">
-                        <span class="text-slate-400">✉</span>
-                        <input type="email" name="email" placeholder="masukkan email Anda" class="w-full bg-transparent text-sm text-slate-700 outline-none" />
+                        <span id="login-credential-icon" class="text-slate-400">✉</span>
+                        <input id="login-credential-input" type="email" name="credential" placeholder="masukkan email Anda" class="w-full bg-transparent text-sm text-slate-700 outline-none" />
                     </div>
                 </div>
                 <div>
@@ -93,5 +94,44 @@
         <span class="text-2xl">☎</span>
     </a>
 </main>
+
+<script>
+    const emailBtn = document.getElementById('login-email-btn');
+    const waBtn = document.getElementById('login-wa-btn');
+    const methodInput = document.getElementById('login-method');
+    const label = document.getElementById('login-credential-label');
+    const icon = document.getElementById('login-credential-icon');
+    const credentialInput = document.getElementById('login-credential-input');
+
+    function setLoginMode(mode) {
+        if (mode === 'whatsapp') {
+            emailBtn.classList.remove('bg-[#5B5DCF]', 'text-white', 'shadow-inner');
+            emailBtn.classList.add('bg-transparent', 'text-slate-500');
+            waBtn.classList.remove('bg-transparent', 'text-slate-500');
+            waBtn.classList.add('bg-[#5B5DCF]', 'text-white', 'shadow-inner');
+            label.textContent = 'WhatsApp';
+            icon.textContent = '📱';
+            credentialInput.type = 'tel';
+            credentialInput.name = 'credential';
+            credentialInput.placeholder = 'masukkan nomor WhatsApp Anda';
+            methodInput.value = 'whatsapp';
+        } else {
+            waBtn.classList.remove('bg-[#5B5DCF]', 'text-white', 'shadow-inner');
+            waBtn.classList.add('bg-transparent', 'text-slate-500');
+            emailBtn.classList.remove('bg-transparent', 'text-slate-500');
+            emailBtn.classList.add('bg-[#5B5DCF]', 'text-white', 'shadow-inner');
+            label.textContent = 'Email';
+            icon.textContent = '✉';
+            credentialInput.type = 'email';
+            credentialInput.name = 'credential';
+            credentialInput.placeholder = 'masukkan email Anda';
+            methodInput.value = 'email';
+        }
+        credentialInput.focus();
+    }
+
+    emailBtn.addEventListener('click', () => setLoginMode('email'));
+    waBtn.addEventListener('click', () => setLoginMode('whatsapp'));
+</script>
 </body>
 </html>

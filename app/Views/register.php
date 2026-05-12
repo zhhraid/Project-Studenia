@@ -46,22 +46,9 @@
 
     <div class="relative z-10 w-full max-w-2xl rounded-[32px] bg-white/95 p-8 shadow-fancy backdrop-blur-xl sm:p-12">
         <div class="flex flex-col items-center text-center">
-            <svg class="h-24 w-24" viewBox="0 0 120 120" fill="none">
-                <circle cx="60" cy="35" r="8" fill="#FF6B6B"/>
-                <circle cx="75" cy="45" r="8" fill="#FFD93D"/>
-                <circle cx="80" cy="62" r="8" fill="#6BCB77"/>
-                <circle cx="70" cy="78" r="8" fill="#4D96FF"/>
-                <circle cx="50" cy="82" r="8" fill="#A78BFA"/>
-                <circle cx="30" cy="78" r="8" fill="#F472B6"/>
-                <circle cx="20" cy="62" r="8" fill="#FF8C42"/>
-                <circle cx="25" cy="45" r="8" fill="#667EEA"/>
-                <circle cx="40" cy="35" r="8" fill="#FF6B6B"/>
-                <circle cx="60" cy="60" r="5" fill="#1F1B4C"/>
-                <path d="M60 60 L60 110 M40 95 L80 95 M45 100 L75 100 M50 105 L70 105" stroke="#1F1B4C" stroke-width="2" stroke-linecap="round"/>
-            </svg>
-            <p class="mt-4 text-sm font-semibold text-slate-500">studenia.id</p>
-            <h1 class="mt-4 text-2xl font-semibold text-slate-900">Daftar Akun Baru</h1>
-            <p class="mt-2 text-3xl font-bold text-slate-900">Studenia</p>
+            <img src="/images/logo.png" alt="Studenia logo" class="h-24 w-auto" />
+            <h1 class="mt-6 text-2xl font-semibold text-slate-900">Daftar Akun Baru</h1>
+            <p class="mt-1 text-3xl font-bold text-slate-900">Studenia</p>
             <p class="mt-3 text-sm text-slate-500">isi data diri Anda untuk memulai</p>
         </div>
 

@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <title>Studenia | Portal Persiapan TOP PTN & Kedinasan</title>
-    <meta name="description" content="Tampilan landing page Studenia dengan desain modern untuk portal pelajar persiapan PTN dan Kedinasan.">
+    <meta name="description" content="Platform Terlengkap Teman Perjuanganmu Lulus TOP PTN & Kedinasan Sekali Coba!">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link rel="shortcut icon" type="image/png" href="/favicon.ico">
     <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -18,8 +18,8 @@
                         primary: '#221B5D',
                         secondary: '#5B5DCF',
                         accent: '#FFC82C',
-                        surface: '#F6F4FF',
-                        surface2: '#F0F1FF',
+                        surface: '#dbd6f6',
+                        surface2: '#e5e7fc',
                         text: '#12123E',
                         muted: '#5F5F8D'
                     },
@@ -36,7 +36,7 @@
     <style>
         body {
             font-family: 'Inter', sans-serif;
-            background: #ffffff;
+            background: hsl(251, 71%, 89%);
             color: #12123E;
         }
         .gradient-ring {
@@ -49,25 +49,24 @@
 </head>
 <body class="antialiased">
 
-<main class="relative overflow-hidden bg-white">
+<main class="relative overflow-hidden bg-[#F7EBFF]">
     <div class="absolute right-0 top-24 h-56 w-56 rounded-full gradient-ring blur-3xl opacity-70"></div>
     <div class="absolute left-0 top-40 h-40 w-40 rounded-full bg-[#E8D8FF] opacity-80"></div>
 
-    <header class="relative z-10 border-b border-slate-200 bg-white/90 backdrop-blur-sm">
+    <header class="relative z-10 border-b border-slate-200 bg-[#F3E8FF]/80 backdrop-blur-sm">
         <div class="mx-auto flex max-w-7xl items-center justify-between px-5 py-5 lg:px-8">
-            <a href="#beranda" class="inline-flex items-center gap-3 text-lg font-semibold text-primary">
-                <span class="inline-flex h-11 w-11 items-center justify-center rounded-2xl bg-primary text-white shadow-soft">S</span>
-                Studenia
+            <a href="#beranda" class="inline-flex items-center gap-3 text-xl font-bold text-primary">
+                <img src="/images/logo.png" alt="Logo Studenia Large" class="h-10 w-auto">
+                STUDENIA
             </a>
             <nav class="hidden items-center gap-8 text-sm font-medium text-muted md:flex">
-                <a href="#beranda" class="hover:text-primary">Beranda</a>
-                <a href="#fitur" class="hover:text-primary">Fitur</a>
-                <a href="#mengapa" class="hover:text-primary">Mengapa</a>
-                <a href="#faq" class="hover:text-primary">FAQ</a>
+                <a href="#beranda" class="hover:text-primary">Tentang Kami</a>
+                <a href="#fitur" class="hover:text-primary">Fitur Unggulan</a>
+                <a href="#mengapa" class="hover:text-primary">Kenapa Kami</a>
+                <a href="#faq" class="hover:text-primary">Faq</a>
             </nav>
             <div class="hidden items-center gap-3 md:flex">
-                <a href="/login" class="rounded-full border border-slate-300 px-5 py-2 text-sm font-semibold text-primary transition hover:border-primary hover:bg-primary/10">Login</a>
-                <a href="/register" class="rounded-full bg-primary px-5 py-2 text-sm font-semibold text-white shadow-soft transition hover:bg-[#1A1349]">Daftar Sekarang</a>
+                <a href="/login" class="rounded-full border border-slate-300 px-5 py-2 text-sm font-semibold text-primary transition hover:border-primary hover:bg-primary/10">Login Studenia</a>
             </div>
         </div>
     </header>
@@ -76,66 +75,30 @@
         <div class="relative max-w-2xl space-y-7">
             <div class="inline-flex items-center gap-3 rounded-full border border-secondary/20 bg-secondary/10 px-4 py-2 text-sm font-semibold text-secondary">
                 <span class="inline-flex h-8 w-8 items-center justify-center rounded-full bg-secondary text-white">01</span>
-                Platform Terlengkap Teman Perjuanganmu
+                Studenia Portalnya Student Se-Indonesia
             </div>
             <div class="space-y-6">
-                <h1 class="text-4xl font-extrabold tracking-tight text-primary sm:text-5xl">Tampilan Landing Page yang Mirip dengan Studenia</h1>
-                <p class="max-w-xl text-base leading-7 text-muted">Layanan persiapan TOP PTN dan Kedinasan dengan modul lengkap, video pembelajaran, materi intensif, dan bimbingan ahli agar kamu siap meraih impian.</p>
+                <h1 class="text-4xl font-extrabold tracking-tight text-primary sm:text-5xl">Platform Terlengkap Teman Perjuanganmu Lulus TOP PTN & Kedinasan Sekali Coba!</h1>
+                <p class="max-w-xl text-base leading-7 text-muted">Lengkapi belajarmu dengan latihan rutin bersama kami! Latihan berulang kali akan membuat kamu makin siap menghadapi ujian Kedinasan, CPNS dan masuk PTN impianmu.</p>
             </div>
             <div class="grid max-w-xl grid-cols-1 gap-4 sm:grid-cols-2">
-                <a href="/register" class="inline-flex items-center justify-center rounded-full bg-primary px-6 py-3 text-sm font-semibold text-white shadow-soft transition hover:bg-[#1A1349]">Lihat Paket Terbaik</a>
-                <a href="#fitur" class="inline-flex items-center justify-center rounded-full border border-slate-300 bg-white px-6 py-3 text-sm font-semibold text-primary transition hover:border-primary hover:bg-primary/10">Lihat keunggulan</a>
+                <a href="/register" class="inline-flex items-center justify-center rounded-full bg-primary px-6 py-3 text-sm font-semibold text-white shadow-soft transition hover:bg-[#1A1349]">Claim Tryout GRATIS Disini</a>
+                <a href="/login" class="inline-flex items-center justify-center rounded-full border border-slate-300 bg-white px-6 py-3 text-sm font-semibold text-primary transition hover:border-primary hover:bg-primary/10">Login Studenia</a>
             </div>
             <div class="flex flex-wrap gap-4 text-sm text-muted md:gap-6">
                 <div class="flex min-w-[160px] items-center gap-3 rounded-3xl bg-surface px-4 py-4 shadow-sm">
-                    <div class="flex h-12 w-12 items-center justify-center rounded-2xl bg-primary text-white">216</div>
+                    <div class="flex h-12 w-12 items-center justify-center rounded-2xl bg-primary text-white">222</div>
                     <div>
-                        <p class="text-sm font-semibold text-primary">TOP PTN</p>
-                        <p class="text-xs">Telah dibantu</p>
-                    </div>
-                </div>
-                <div class="flex min-w-[160px] items-center gap-3 rounded-3xl bg-surface px-4 py-4 shadow-sm">
-                    <div class="flex h-12 w-12 items-center justify-center rounded-2xl bg-accent text-primary">4.9</div>
-                    <div>
-                        <p class="text-sm font-semibold text-primary">Rating</p>
-                        <p class="text-xs">Dari pengguna</p>
+                        <p class="text-sm font-semibold text-primary">Siswa Online</p>
+                        <p class="text-xs">Aktif Bergabung</p>
                     </div>
                 </div>
             </div>
         </div>
 
-        <div class="relative mx-auto max-w-xl lg:mx-0">
+        <div class="relative mx-auto max-w-lg lg:max-w-xl lg:mx-0">
             <div class="pointer-events-none absolute -left-10 top-8 h-28 w-28 rounded-full bg-secondary/30 blur-2xl"></div>
-            <div class="relative overflow-hidden rounded-[36px] border border-slate-200 bg-[#FBF9FF] p-6 shadow-soft">
-                <div class="absolute -right-8 top-1/4 h-24 w-24 rounded-full bg-accent/20"></div>
-                <div class="absolute -left-12 bottom-0 h-20 w-20 rounded-full bg-secondary/20"></div>
-                <div class="relative overflow-hidden rounded-[28px] bg-[#403EC8] p-5 text-white shadow-xl sm:p-7">
-                    <div class="flex items-center justify-between text-sm uppercase tracking-[0.24em] text-white/70">
-                        <span>Studenia</span>
-                        <span>Portal Mobile</span>
-                    </div>
-                    <div class="mt-8 rounded-[24px] bg-[#241C6E] p-5">
-                        <div class="mb-5 rounded-3xl bg-[#2C2388] p-4">
-                            <p class="text-sm uppercase text-white/70">Akses di mana saja</p>
-                            <h2 class="mt-3 text-3xl font-semibold">Belajar Online</h2>
-                        </div>
-                        <div class="grid gap-3 text-sm text-white/80 sm:grid-cols-2">
-                            <div class="rounded-3xl bg-[#332B7B] p-4">
-                                <p class="font-semibold">Video Pembelajaran</p>
-                            </div>
-                            <div class="rounded-3xl bg-[#332B7B] p-4">
-                                <p class="font-semibold">Materi Uji SKD</p>
-                            </div>
-                            <div class="rounded-3xl bg-[#332B7B] p-4">
-                                <p class="font-semibold">E-Book Materi</p>
-                            </div>
-                            <div class="rounded-3xl bg-[#332B7B] p-4">
-                                <p class="font-semibold">Support 24/7</p>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-            </div>
+            <img src="/images/hero.png" alt="Siswa Studenia" class="relative z-10 w-full h-auto drop-shadow-xl">
         </div>
     </section>
 
@@ -363,7 +326,10 @@
     <footer class="border-t border-slate-200 bg-[#0F0B2B] text-white">
         <div class="mx-auto grid max-w-7xl gap-10 px-5 py-16 lg:grid-cols-3 lg:px-8">
             <div class="space-y-4">
-                <p class="text-sm font-semibold uppercase tracking-[0.35em] text-secondary">Studenia</p>
+                <div class="flex items-center gap-3">
+                    <img src="/images/logo.png" alt="Studenia Logo" class="h-8 w-auto">
+                    <span class="text-xl font-bold text-white">Studenia</span>
+                </div>
                 <p class="max-w-sm text-sm leading-7 text-white/70">Platform persiapan ujian perguruan tinggi dan kedinasan dengan materi, tryout, dan dukungan ahli.</p>
             </div>
             <div class="grid gap-4 text-sm text-white/70">
